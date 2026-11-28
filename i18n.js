@@ -26,7 +26,7 @@ window.I18N = {
     tl1_t: 'May 2025 → Oct 2026', tl1_h: 'Full-stack & mobile developer <small>fixed-term</small>',
     tl1_p: 'Co-developer and maintainer of Eliyah Express, Pegasus and Phebus. Spring Boot APIs, Nuxt.js, GitLab CI/CD, Linux deployments. Flutter mobile development (Android & iOS): Eliyah Express Mobile and Alioth Mobile, from design to store publication. Requirements gathering, corrective and evolutive maintenance, support for operations teams.',
     tl2_t: 'Feb → May 2025', tl2_h: 'Web developer <small>internship</small>',
-    tl2_p: 'Final-year project, the entry point to the platforms I later maintained.',
+    tl2_p: 'The entry point to the platforms I later maintained.',
     tl3_t: 'Mar → Sept 2024', tl3_h: 'Embedded security system <small>internship</small>',
     tl3_p: 'Intrusion detection, access control and video surveillance on microcontrollers programmed in C/C++.',
     tl4_t: 'Jan → Feb 2024', tl4_h: 'Laravel developer <small>internship</small>',
